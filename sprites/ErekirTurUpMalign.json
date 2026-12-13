@@ -1,0 +1,81 @@
+	{
+	//details,
+
+	"type": "PowerTurret",
+	"name": "ErekirTurUpMalign",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["carbide/2000","beryllium/10000","silicon/5000","graphite/5000","phase-fabric/2000"],//4444
+	"category": "turret",
+	"research": "malign",//4444
+	
+	//specs,
+
+	"size": 6,//4444
+	"health": 18000,//4444
+	
+	"rotateSpeed": 10,
+	"reload": 10,//4444
+	
+	
+	"canOverdrive": true,
+	"consumes": {"power": 400},//4444
+	
+	"range": 410,//4444
+	"inaccuracy": 0,//4444
+	"shootSound": "shootMalign",//4444
+	"soundPitchMin": 0.9,
+	"soundPitchMax": 1.1,
+	"shootCone": 5,//4444
+	"shootY": 0,
+	"targetGround": true,
+	"targetAir": true,
+	
+	"shootType": {
+		//Dummy
+		"keepVelocity": false,
+		"type": BasicBulletType,
+		"lifetime": 1,
+		"speed": 360,
+		
+		"damage": 1,
+		"instantDisappear": true,
+		"collides": false,
+		"hittable": false,
+		"reflectable": false,
+		"absorbable": false,
+		
+		"hitEffect": none,
+		"despawnEffect": none,
+		
+		"fragBullets": 3,
+		"fragOnHit": false,
+		"fragRandomSpread": 45,
+		"fragSpread": 0,
+		"fragAngle": 0,
+		"fragVelocityMin": 1,
+		"fragOffsetMin": 0,
+		"fragOffsetMax": 0,
+		"fragBullet": {
+			"collidesGround": true,
+			"collidesAir": true,
+			
+			"keepVelocity": false,
+			"type": ShrapnelBulletType,
+			"hitEffect": none,
+			"despawnEffect": none,
+			
+			"length": 440,
+			"width": 12,
+			"fromColor": d370d3,
+			"toColor": d370d3,
+			"hitLarge": true,
+			"serrations": 0,
+			
+			"damage": 1800,
+			"buildingDamageMultiplier": 0.1,
+		}
+	}
+}
